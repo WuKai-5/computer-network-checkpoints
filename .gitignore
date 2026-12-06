@@ -1,9 +1,5 @@
-.work/
-__pycache__/
-*.pyc
-build/
-runs/
-*.pcap
-*.pcapng
-*.log
-check7-relay-state.json
+/build
+/.ccls-cache
+/.vscode
+*.swp
+/.cache
